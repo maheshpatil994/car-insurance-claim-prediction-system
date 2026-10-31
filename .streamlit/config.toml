@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#1E5AA8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F4F8"
+textColor = "#1F2937"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+config.toml:

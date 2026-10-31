@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database with personal data
+database/*.db
+
+# Trained model (recreate with: python train_model.py)
+models/*.joblib
+
+# Secrets
+.env
+
+# Editor files
+.vscode/
